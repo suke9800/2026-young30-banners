@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>현수막 시안 20종 (300×90)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0f1115;
+    color: #f4f4f5;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    padding: 28px 20px 64px;
+  }
+  .wrap { max-width: 1320px; margin: 0 auto; }
+  header {
+    text-align: center;
+    margin-bottom: 32px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #27272a;
+  }
+  header h1 { font-size: clamp(24px, 3.5vw, 38px); margin-bottom: 8px; }
+  header p { color: #a1a1aa; font-size: 15px; }
+  .grid { display: flex; flex-direction: column; gap: 26px; }
+  .card {
+    background: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .card-head h2 { font-size: 18px; font-weight: 700; color: #fafafa; }
+  .dl-btn {
+    text-decoration: none;
+    background: #27272a;
+    color: #e4e4e7;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .dl-btn:hover { background: #3f3f46; }
+  .card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    cursor: zoom-in;
+  }
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 24px;
+    cursor: zoom-out;
+  }
+  .modal.open { display: flex; }
+  .modal img { max-width: 96vw; max-height: 82vh; border-radius: 8px; }
+  .modal p { margin-top: 14px; font-size: 18px; font-weight: 700; color: #fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>연말 모임 현수막 시안 20종</h1>
+    <p>300×90cm 비율 (3000×900px) · 이미지 클릭 시 크게 보기</p>
+  </header>
+  <main class="grid">
+    
+    <article class="card">
+      <div class="card-head">
+        <h2>01. 아직 한창이지~~^^ (성수 파파라치 스트리트 포토)</h2>
+        <a class="dl-btn" href="./01_paparazzi_young_at_heart.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./01_paparazzi_young_at_heart.png" alt="01. 아직 한창이지~~^^ (성수 파파라치 스트리트 포토)" loading="lazy" onclick="openModal(this.src, '01. 아직 한창이지~~^^ (성수 파파라치 스트리트 포토)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>02. 마음은 스무 살 · 몸은 밤 10시 자동 종료 (3D 클레이메이션)</h2>
+        <a class="dl-btn" href="./02_claymation_10pm_shutdown.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./02_claymation_10pm_shutdown.png" alt="02. 마음은 스무 살 · 몸은 밤 10시 자동 종료 (3D 클레이메이션)" loading="lazy" onclick="openModal(this.src, '02. 마음은 스무 살 · 몸은 밤 10시 자동 종료 (3D 클레이메이션)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>03. 스투시 입고 순대국 먹는 날 (8090 레트로 코믹 포스터)</h2>
+        <a class="dl-btn" href="./03_retro_comic_stussy_gukbap.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./03_retro_comic_stussy_gukbap.png" alt="03. 스투시 입고 순대국 먹는 날 (8090 레트로 코믹 포스터)" loading="lazy" onclick="openModal(this.src, '03. 스투시 입고 순대국 먹는 날 (8090 레트로 코믹 포스터)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>04. 오늘만 20대 · 내일 숙취는 내일의 내가 감당한다 (네온 사이버펑크)</h2>
+        <a class="dl-btn" href="./04_neon_cyberpunk_tonight20s.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./04_neon_cyberpunk_tonight20s.png" alt="04. 오늘만 20대 · 내일 숙취는 내일의 내가 감당한다 (네온 사이버펑크)" loading="lazy" onclick="openModal(this.src, '04. 오늘만 20대 · 내일 숙취는 내일의 내가 감당한다 (네온 사이버펑크)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>05. 겉은 성수동, 속은 아재 · 호랑이도 서른 넘으면 루테인 (민화 패러디)</h2>
+        <a class="dl-btn" href="./05_korean_minhwa_lutein.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./05_korean_minhwa_lutein.png" alt="05. 겉은 성수동, 속은 아재 · 호랑이도 서른 넘으면 루테인 (민화 패러디)" loading="lazy" onclick="openModal(this.src, '05. 겉은 성수동, 속은 아재 · 호랑이도 서른 넘으면 루테인 (민화 패러디)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>06. 체력 15% · 젊은 척 999% · PRESS START TO 2차 (픽셀 아케이드)</h2>
+        <a class="dl-btn" href="./06_pixel_arcade_hp15.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./06_pixel_arcade_hp15.png" alt="06. 체력 15% · 젊은 척 999% · PRESS START TO 2차 (픽셀 아케이드)" loading="lazy" onclick="openModal(this.src, '06. 체력 15% · 젊은 척 999% · PRESS START TO 2차 (픽셀 아케이드)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>07. 입은 뉴진스, 속은 SG워너비 (80년대 시티팝 한강 애니)</h2>
+        <a class="dl-btn" href="./07_city_pop_newjeans_sg.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./07_city_pop_newjeans_sg.png" alt="07. 입은 뉴진스, 속은 SG워너비 (80년대 시티팝 한강 애니)" loading="lazy" onclick="openModal(this.src, '07. 입은 뉴진스, 속은 SG워너비 (80년대 시티팝 한강 애니)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>08. 서른 살의 우아한 발악 · 얼죽아의 성배 (르네상스 명화 패러디)</h2>
+        <a class="dl-btn" href="./08_renaissance_elegant_struggle.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./08_renaissance_elegant_struggle.png" alt="08. 서른 살의 우아한 발악 · 얼죽아의 성배 (르네상스 명화 패러디)" loading="lazy" onclick="openModal(this.src, '08. 서른 살의 우아한 발악 · 얼죽아의 성배 (르네상스 명화 패러디)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>09. 스윗 영써티 출동^^~~ 오늘 우리 분위기 미쳤다ㅎㅎ (Y2K 3D 풍선)</h2>
+        <a class="dl-btn" href="./09_3d_balloon_sweet_young30.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./09_3d_balloon_sweet_young30.png" alt="09. 스윗 영써티 출동^^~~ 오늘 우리 분위기 미쳤다ㅎㅎ (Y2K 3D 풍선)" loading="lazy" onclick="openModal(this.src, '09. 스윗 영써티 출동^^~~ 오늘 우리 분위기 미쳤다ㅎㅎ (Y2K 3D 풍선)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>10. 만 나이로 우기면 아직 20대 (성수 벽돌 그래피티)</h2>
+        <a class="dl-btn" href="./10_graffiti_international_age.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./10_graffiti_international_age.png" alt="10. 만 나이로 우기면 아직 20대 (성수 벽돌 그래피티)" loading="lazy" onclick="openModal(this.src, '10. 만 나이로 우기면 아직 20대 (성수 벽돌 그래피티)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>11. 나잇값? 그거 어떻게 하는 건데 (하이엔드 보그 화보)</h2>
+        <a class="dl-btn" href="./11_luxury_vogue_selfie.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./11_luxury_vogue_selfie.png" alt="11. 나잇값? 그거 어떻게 하는 건데 (하이엔드 보그 화보)" loading="lazy" onclick="openModal(this.src, '11. 나잇값? 그거 어떻게 하는 건데 (하이엔드 보그 화보)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>12. 기호 30번 젊은척당 · 밤 10시 귀가권 보장 (선거 현수막)</h2>
+        <a class="dl-btn" href="./12_election_party_no30.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./12_election_party_no30.png" alt="12. 기호 30번 젊은척당 · 밤 10시 귀가권 보장 (선거 현수막)" loading="lazy" onclick="openModal(this.src, '12. 기호 30번 젊은척당 · 밤 10시 귀가권 보장 (선거 현수막)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>13. 뛰는 건 5km, 마시는 건 5차 · 무릎보호대 필수 (한강 러닝크루)</h2>
+        <a class="dl-btn" href="./13_hanriver_5km_5rounds.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./13_hanriver_5km_5rounds.png" alt="13. 뛰는 건 5km, 마시는 건 5차 · 무릎보호대 필수 (한강 러닝크루)" loading="lazy" onclick="openModal(this.src, '13. 뛰는 건 5km, 마시는 건 5차 · 무릎보호대 필수 (한강 러닝크루)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>14. 형, 카톡에 '^^' 좀 빼요!! (팝아트 코믹 스트립)</h2>
+        <a class="dl-btn" href="./14_pop_art_stop_caret.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./14_pop_art_stop_caret.png" alt="14. 형, 카톡에 '^^' 좀 빼요!! (팝아트 코믹 스트립)" loading="lazy" onclick="openModal(this.src, '14. 형, 카톡에 '^^' 좀 빼요!! (팝아트 코믹 스트립)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>15. 굿바이 2026, 웰컴 도수치료 (감성 수채화 겨울 포차)</h2>
+        <a class="dl-btn" href="./15_watercolor_goodbye_2026.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./15_watercolor_goodbye_2026.png" alt="15. 굿바이 2026, 웰컴 도수치료 (감성 수채화 겨울 포차)" loading="lazy" onclick="openModal(this.src, '15. 굿바이 2026, 웰컴 도수치료 (감성 수채화 겨울 포차)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>16. 젊은 척 VS 내일의 숙취 · 밤 11시 KO 예상 (UFC 복싱 매치)</h2>
+        <a class="dl-btn" href="./16_boxing_vs_hangover.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./16_boxing_vs_hangover.png" alt="16. 젊은 척 VS 내일의 숙취 · 밤 11시 KO 예상 (UFC 복싱 매치)" loading="lazy" onclick="openModal(this.src, '16. 젊은 척 VS 내일의 숙취 · 밤 11시 KO 예상 (UFC 복싱 매치)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>17. 체력.dll이 부족합니다 · 그래도 놀겠습니까? (윈도우95 & 싸이월드)</h2>
+        <a class="dl-btn" href="./17_y2k_stamina_dll.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./17_y2k_stamina_dll.png" alt="17. 체력.dll이 부족합니다 · 그래도 놀겠습니까? (윈도우95 & 싸이월드)" loading="lazy" onclick="openModal(this.src, '17. 체력.dll이 부족합니다 · 그래도 놀겠습니까? (윈도우95 & 싸이월드)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>18. 카드 XXX: 겉MZ 속국밥 · 행운템 얼죽아 (금박 타로 태피스트리)</h2>
+        <a class="dl-btn" href="./18_gold_tarot_card30.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./18_gold_tarot_card30.png" alt="18. 카드 XXX: 겉MZ 속국밥 · 행운템 얼죽아 (금박 타로 태피스트리)" loading="lazy" onclick="openModal(this.src, '18. 카드 XXX: 겉MZ 속국밥 · 행운템 얼죽아 (금박 타로 태피스트리)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>19. 전석 의자 제공 페스티벌 · 스탠딩은 무릎 아파서 못 함 (바이닐 LP)</h2>
+        <a class="dl-btn" href="./19_vinyl_seated_festival.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./19_vinyl_seated_festival.png" alt="19. 전석 의자 제공 페스티벌 · 스탠딩은 무릎 아파서 못 함 (바이닐 LP)" loading="lazy" onclick="openModal(this.src, '19. 전석 의자 제공 페스티벌 · 스탠딩은 무릎 아파서 못 함 (바이닐 LP)')">
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h2>20. 자정 전 전원 귀가 작전 · 불타는 금요일, 그러나 내일 출근 (블록버스터)</h2>
+        <a class="dl-btn" href="./20_blockbuster_midnight_home.png" download>원본 저장 (3000×900)</a>
+      </div>
+      <img src="./20_blockbuster_midnight_home.png" alt="20. 자정 전 전원 귀가 작전 · 불타는 금요일, 그러나 내일 출근 (블록버스터)" loading="lazy" onclick="openModal(this.src, '20. 자정 전 전원 귀가 작전 · 불타는 금요일, 그러나 내일 출근 (블록버스터)')">
+    </article>
+  </main>
+</div>
+<div class="modal" id="modal" onclick="this.classList.remove('open')">
+  <img id="modal-img" src="" alt="">
+  <p id="modal-title"></p>
+</div>
+<script>
+  function openModal(src, title) {
+    document.getElementById('modal-img').src = src;
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal').classList.add('open');
+  }
+</script>
+</body>
+</html>
