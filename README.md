@@ -1,63 +1,63 @@
 # 2026 영써티 송년회 현수막 시안 20선 (300×90cm)
 
-친구들이랑 한눈에 보고 번호로 고를 수 있도록 **300×90 비율 (3000×900px)** 20종을 모아두었습니다.
+나노바나나(Nano Banana) 이미지 생성으로 제작한 **300×90 비율 (3000×900px)** 현수막 시안 20종입니다.
 
-### 01. 스트리트 브랜드 룩북 스타일 (Stussy/Supreme 패러디) (`01_streetwear_boxlogo.png`)
-![01 스트리트 브랜드 룩북 스타일 (Stussy/Supreme 패러디)](./01_streetwear_boxlogo.png)
+### 01. 스트리트 룩북 포토 (아이스 아메리카노 & 아이폰Pro) (`01_streetwear_editorial.png`)
+![01 스트리트 룩북 포토 (아이스 아메리카노 & 아이폰Pro)](./01_streetwear_editorial.png)
 
-### 02. 스윗 영써티 카톡 단톡방 패러디 (`02_sweet_kakao_chat.png`)
-![02 스윗 영써티 카톡 단톡방 패러디](./02_sweet_kakao_chat.png)
+### 02. 3D 클레이메이션 피규어 디오라마 (`02_3d_claymation.png`)
+![02 3D 클레이메이션 피규어 디오라마](./02_3d_claymation.png)
 
-### 03. 동네 마트 특가 전단지 스타일 (B급 병맛) (`03_retro_mart_flyer.png`)
-![03 동네 마트 특가 전단지 스타일 (B급 병맛)](./03_retro_mart_flyer.png)
+### 03. 8090 레트로 코믹 영화 포스터 (무릎보호대 착용) (`03_retro_comic_poster.png`)
+![03 8090 레트로 코믹 영화 포스터 (무릎보호대 착용)](./03_retro_comic_poster.png)
 
-### 04. 길거리 선거 현수막 스타일 (기호 30번) (`04_korea_election_banner.png`)
-![04 길거리 선거 현수막 스타일 (기호 30번)](./04_korea_election_banner.png)
+### 04. 성수동 네온 사이버펑크 나이트 (`04_neon_cyberpunk.png`)
+![04 성수동 네온 사이버펑크 나이트](./04_neon_cyberpunk.png)
 
-### 05. Y2K 레트로 윈도우95 OS 스타일 (`05_y2k_win95_os.png`)
-![05 Y2K 레트로 윈도우95 OS 스타일](./05_y2k_win95_os.png)
+### 05. 한국 전통 민화 패러디 (선비·호랑이·밀크씨슬) (`05_korean_minhwa_folk.png`)
+![05 한국 전통 민화 패러디 (선비·호랑이·밀크씨슬)](./05_korean_minhwa_folk.png)
 
-### 06. 호외 신문 1면 특보 스타일 (`06_newspaper_breaking.png`)
-![06 호외 신문 1면 특보 스타일](./06_newspaper_breaking.png)
+### 06. 16비트 픽셀 아케이드 게임 (BOSS: 내일의 숙취) (`06_pixel_arcade_rpg.png`)
+![06 16비트 픽셀 아케이드 게임 (BOSS: 내일의 숙취)](./06_pixel_arcade_rpg.png)
 
-### 07. 성수동 네온 사이버펑크 클럽 포스터 (`07_neon_cyberpunk_club.png`)
-![07 성수동 네온 사이버펑크 클럽 포스터](./07_neon_cyberpunk_club.png)
+### 07. 80년대 시티팝 레트로 애니 (한강 드라이브) (`07_city_pop_anime.png`)
+![07 80년대 시티팝 레트로 애니 (한강 드라이브)](./07_city_pop_anime.png)
 
-### 08. 레트로 포차/청춘주점 간판 스타일 (`08_retro_izakaya_pocha.png`)
-![08 레트로 포차/청춘주점 간판 스타일](./08_retro_izakaya_pocha.png)
+### 08. 르네상스 명화 패러디 (얼죽아 성배) (`08_renaissance_oil_painting.png`)
+![08 르네상스 명화 패러디 (얼죽아 성배)](./08_renaissance_oil_painting.png)
 
-### 09. 하이엔드 패션 매거진 커버 스타일 (`09_luxury_magazine_vogue.png`)
-![09 하이엔드 패션 매거진 커버 스타일](./09_luxury_magazine_vogue.png)
+### 09. Y2K 3D 메탈릭 풍선 타이포그래피 (`09_3d_balloon_pop.png`)
+![09 Y2K 3D 메탈릭 풍선 타이포그래피](./09_3d_balloon_pop.png)
 
-### 10. RPG 게임 상태창 & 보스 레이드 스타일 (`10_rpg_status_window.png`)
-![10 RPG 게임 상태창 & 보스 레이드 스타일](./10_rpg_status_window.png)
+### 10. 성수 벽돌 그래피티 스트리트 아트 (`10_street_graffiti_mural.png`)
+![10 성수 벽돌 그래피티 스트리트 아트](./10_street_graffiti_mural.png)
 
-### 11. 스위스 바우하우스 기하학 포스터 스타일 (`11_swiss_bauhaus_grid.png`)
-![11 스위스 바우하우스 기하학 포스터 스타일](./11_swiss_bauhaus_grid.png)
+### 11. 하이엔드 패션 매거진 화보 (VOGUE 스타일) (`11_luxury_vogue_editorial.png`)
+![11 하이엔드 패션 매거진 화보 (VOGUE 스타일)](./11_luxury_vogue_editorial.png)
 
-### 12. 러닝크루 마라톤 배번호 & 스트라바 스타일 (`12_running_crew_marathon.png`)
-![12 러닝크루 마라톤 배번호 & 스트라바 스타일](./12_running_crew_marathon.png)
+### 12. 기호 30번 젊은척당 선거 홍보 현수막 (`12_election_campaign_poster.png`)
+![12 기호 30번 젊은척당 선거 홍보 현수막](./12_election_campaign_poster.png)
 
-### 13. 팝아트 코믹북 & 말풍선 스타일 (`13_comic_popart_speech.png`)
-![13 팝아트 코믹북 & 말풍선 스타일](./13_comic_popart_speech.png)
+### 13. 한강 러닝크루 스포츠 광고 화보 (`13_hanriver_running_crew.png`)
+![13 한강 러닝크루 스포츠 광고 화보](./13_hanriver_running_crew.png)
 
-### 14. 주식 상한가 차트 & 금융 터미널 스타일 (`14_stock_chart_crypto.png`)
-![14 주식 상한가 차트 & 금융 터미널 스타일](./14_stock_chart_crypto.png)
+### 14. 팝아트 코믹스 (이모티콘 ^^ 좀 빼요!!) (`14_pop_art_comic_strip.png`)
+![14 팝아트 코믹스 (이모티콘 ^^ 좀 빼요!!)](./14_pop_art_comic_strip.png)
 
-### 15. 약국 처방전 & 건강검진 결과표 스타일 (`15_hospital_prescription.png`)
-![15 약국 처방전 & 건강검진 결과표 스타일](./15_hospital_prescription.png)
+### 15. 감성 수채화 겨울 골목 포차 일러스트 (`15_cozy_watercolor_alley.png`)
+![15 감성 수채화 겨울 골목 포차 일러스트](./15_cozy_watercolor_alley.png)
 
-### 16. 시티팝 바이닐 LP & 뮤직 페스티벌 스타일 (`16_vinyl_jazz_festival.png`)
-![16 시티팝 바이닐 LP & 뮤직 페스티벌 스타일](./16_vinyl_jazz_festival.png)
+### 16. UFC·복싱 타이틀 매치 (영한 척 VS 내일의 숙취) (`16_ufc_boxing_fight_night.png`)
+![16 UFC·복싱 타이틀 매치 (영한 척 VS 내일의 숙취)](./16_ufc_boxing_fight_night.png)
 
-### 17. 성수동 힙스터 카페 영수증 스타일 (`17_receipt_minimal_cafe.png`)
-![17 성수동 힙스터 카페 영수증 스타일](./17_receipt_minimal_cafe.png)
+### 17. Y2K 윈도우95 & 싸이월드 미니홈피 (`17_y2k_win95_cyworld.png`)
+![17 Y2K 윈도우95 & 싸이월드 미니홈피](./17_y2k_win95_cyworld.png)
 
-### 18. 복싱/UFC 타이틀 매치 포스터 스타일 (`18_championship_boxing.png`)
-![18 복싱/UFC 타이틀 매치 포스터 스타일](./18_championship_boxing.png)
+### 18. 신비로운 금박 타로카드 운세 태피스트리 (`18_mystic_gold_tarot.png`)
+![18 신비로운 금박 타로카드 운세 태피스트리](./18_mystic_gold_tarot.png)
 
-### 19. 추억의 학교 칠판 & 분필 낙서 스타일 (`19_school_chalkboard_90s.png`)
-![19 추억의 학교 칠판 & 분필 낙서 스타일](./19_school_chalkboard_90s.png)
+### 19. 70년대 리소그래프 바이닐 LP 뮤직 페스티벌 (`19_vintage_vinyl_festival.png`)
+![19 70년대 리소그래프 바이닐 LP 뮤직 페스티벌](./19_vintage_vinyl_festival.png)
 
-### 20. 신비로운 금박 타로카드 운세 스타일 (`20_tarot_mystic_gold.png`)
-![20 신비로운 금박 타로카드 운세 스타일](./20_tarot_mystic_gold.png)
+### 20. 할리우드 액션 코미디 블록버스터 포스터 (`20_hollywood_blockbuster.png`)
+![20 할리우드 액션 코미디 블록버스터 포스터](./20_hollywood_blockbuster.png)
